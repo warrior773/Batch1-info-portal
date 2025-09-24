@@ -1,0 +1,98 @@
+/* General Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color:#d35400;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+main {
+  padding: 40px 20px;
+}
+
+/* Table Styles */
+.table-section {
+  overflow-x: auto;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.back-btn {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 10px 16px;
+  background-color: #f39c12;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #d35400;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+thead {
+  background-color: #f39c12;
+  color: #fff;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+@media screen and (max-width: 768px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    background-color: #fff;
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+
+  td {
+    padding-left: 50%;
+    position: relative;
+  }
+
+  td::before {
+    position: absolute;
+    left: 15px;
+    top: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  td:nth-child(1)::before { content: "S/N"; }
+  td:nth-child(2)::before { content: "Full Name"; }
+  td:nth-child(3)::before { content: "Department"; }
+  td:nth-child(4)::before { content: "Email"; }
+  td:nth-child(5)::before { content: "Phone"; }
+  td:nth-child(6)::before { content: "Office"; }
+}
